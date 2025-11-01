@@ -1,0 +1,82 @@
+<!-- ! Sign UP Page -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>logIn System</title>
+    <!-- ! link fontawesome -->
+    <link rel="stylesheet" href="../CSS/all.min.css" />
+    <!-- ! link bootstrap css -->
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css" />
+    <!-- ! link style css -->
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body>
+    <div class="home">
+      <div class="container my-5 text-center">
+        <div class="row">
+          <div class="col-12">
+            <div
+              class="inner w-75 fst-italic p-5 position-relative start-50 end-50 top-50 translate-middle"
+            >
+              <h1 class="header1 my-3">Smart Login System</h1>
+              <input
+                oninput="nameValidation()"
+                id="login-name"
+                name="Name:"
+                type="text"
+                class="form-control fst-italic my-3 mt-5 text-white"
+                placeholder="Enter your name"
+              />
+              <input
+                oninput="emailValidation()"
+                id="login-email"
+                name="Email:"
+                type="email"
+                class="form-control fst-italic my-3 text-white"
+                placeholder="Enter your email"
+              />
+              <input
+                oninput="passwordValidation()"
+                type="password"
+                name="Password:"
+                id="login-password"
+                class="form-control fst-italic my-3 text-white"
+                placeholder="Enter your password"
+              />
+              <p class="text-danger d-none" id="email-message">
+                Email already exists
+              </p>
+              <p class="text-danger d-none" id="email-alert">Email not valid</p>
+              <p class="text-danger d-none" id="password-message">
+                Password must have uppercase + lowercase + number + special
+                char, min 8 chars
+              </p>
+              <p class="text-danger d-none" id="name-message">
+                Name must be at least 2 letters
+              </p>
+              <p class="text-success d-none" id="success-message">Success</p>
+              <button
+              id="addUser"
+                class="fst-italic btn-white btn btn-outline-info w-100 my-3"
+              >
+                Sign Up
+              </button>
+              <p class="text-white fst-italic">
+                You have an account?
+                <a class="text-white fw-bold" href="../index.html">Signin</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ! links js bootstrap -->
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <!-- ! links js singUp -->
+    <script src="../JS/signUp.js"></script>
+  </body>
+</html>

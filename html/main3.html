@@ -1,0 +1,61 @@
+<!-- ! main page -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>logIn System</title>
+    <!-- ! link fontawesome -->
+    <link rel="stylesheet" href="../CSS/all.min.css" />
+    <!-- ! link bootstrap css -->
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css" />
+    <!-- ! link style css -->
+    <link rel="stylesheet" href="../CSS/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark navbar-expand-lg text-white">
+      <div class="container">
+        <a class="navbar-brand " href="#">SMART LOGIN</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                id="logout"
+                class="nav-link active"
+                aria-current="page"
+                href="../index.html"
+                ><button class="btn text-white btn-outline-warning">LogOut</button></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section>
+      <div class="container">
+        <div class="main p-2 my-5 w-75 mx-auto">
+          <h1 class="text-center text-info my-5">
+            Welcome, <span id="name" class="text-capitalize"></span>
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- ! links js bootstrap -->
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <!-- ! links js main -->
+    <script src="../JS/main.js"></script>
+  </body>
+</html>
